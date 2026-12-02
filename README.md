@@ -19,9 +19,9 @@ flowchart LR
     E --> R[route-sim<br/>N replicas × policy]
     K --> D[buster-diff<br/>where and why prefixes diverge]
     K --> L[layout-check<br/>reorder, then replay again]
-    classDef input fill:#f1f5f9,stroke:#64748b,color:#0f172a
-    classDef core fill:#e0e7ff,stroke:#4f46e5,color:#312e81
-    classDef out fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+    classDef input fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef core fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    classDef out fill:#dcfce7,stroke:#16a34a,color:#14532d
     class T input
     class K,E core
     class S,R,D,L out
