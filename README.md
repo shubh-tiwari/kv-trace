@@ -17,7 +17,7 @@ flowchart LR
     K --> E{replay through<br/>block cache · radix cache}
     E --> S[simulate<br/>hit rate, recompute, eviction, TTFT]
     E --> R[route-sim<br/>N replicas × policy]
-    K --> D[buster-diff<br/>where & why prefixes diverge]
+    K --> D[buster-diff<br/>where and why prefixes diverge]
     K --> L[layout-check<br/>reorder, then replay again]
     classDef input fill:#f1f5f9,stroke:#64748b,color:#0f172a
     classDef core fill:#e0e7ff,stroke:#4f46e5,color:#312e81
